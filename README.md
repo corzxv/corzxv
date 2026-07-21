@@ -1,15 +1,10 @@
 # Felipe Cordeiro
 
-Data & BI Analyst with experience in business intelligence, analytics,
-data modeling, process automation and CRM.
+I'm a Data & BI Analyst based in Brasília, currently working with analytics,
+business intelligence, data modeling and process automation.
 
-I currently work with SQL, Python, Power BI, BigQuery and dbt, developing
-dashboards, data pipelines, integrations and automated alerts for marketing,
-sales, finance and operations.
-
-I am also completing a bachelor's degree in Statistics at the University
-of Brasília, where I study statistical modeling, time series, inference
-and machine learning.
+My main tools are SQL, Python, Power BI, BigQuery and dbt. In parallel, I am
+completing my bachelor's degree in Statistics at the University of Brasília.
 
 ## Tech stack
 
