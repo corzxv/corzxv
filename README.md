@@ -1,18 +1,19 @@
 # Felipe Cordeiro
 
-I'm a Data & BI Analyst based in Brasília, currently working with analytics,
-business intelligence, data modeling and process automation.
+Data Analyst and Statistics undergraduate at the University of Brasília, focused on Data Science, Machine Learning and Statistical Modeling.
 
-My main tools are SQL, Python, Power BI, BigQuery and dbt. In parallel, I am
-completing my bachelor's degree in Statistics at the University of Brasília.
+I have professional experience working with data across financial services, payments and industry, using Python, SQL and analytics to solve business problems.
+
+My main interests are machine learning, statistical modeling, time series, NLP and applied data science.
 
 ## Tech stack
 
-- SQL, Python and R
-- Power BI and data visualization
-- BigQuery and dbt
-- Statistical modeling and machine learning
-- Git and GitHub
+- **Languages**: Python, SQL, R
+- **Data Science**: pandas, scikit-learn, statistical modeling, machine learning
+- **Statistics**: time series, inference, stochastic processes, forecasting
+- **Data**: BigQuery, dbt
+- **Visualization**: Power BI, matplotlib
+- **Tools**: Git, GitHub, FastAPI
 
 ## Selected projects
 
